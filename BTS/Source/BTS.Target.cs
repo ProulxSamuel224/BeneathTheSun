@@ -8,8 +8,9 @@ public class BTSTarget : TargetRules
 	public BTSTarget(TargetInfo Target) : base(Target)
 	{
 		Type = TargetType.Game;
-		DefaultBuildSettings = BuildSettingsVersion.V4;
-		
-		ExtraModuleNames.Add("BTS");
+		DefaultBuildSettings = BuildSettingsVersion.V8;
+        IncludeOrderVersion = EngineIncludeOrderVersion.Unreal5_9;
+
+        ExtraModuleNames.Add("BTS");
 	}
 }

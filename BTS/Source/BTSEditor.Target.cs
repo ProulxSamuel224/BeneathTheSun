@@ -8,7 +8,8 @@ public class BTSEditorTarget : TargetRules
 	public BTSEditorTarget( TargetInfo Target) : base(Target)
 	{
 		Type = TargetType.Editor;
-		DefaultBuildSettings = BuildSettingsVersion.V4;
-		ExtraModuleNames.Add("BTS");
+		DefaultBuildSettings = BuildSettingsVersion.V8;
+        IncludeOrderVersion = EngineIncludeOrderVersion.Unreal5_9;
+        ExtraModuleNames.Add("BTS");
 	}
 }
